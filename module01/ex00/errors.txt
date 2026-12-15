@@ -1,0 +1,18 @@
+
+MISTAKE 1: The AI incorrectly states that the Young Traveller Grant is available to all private-sector employees under 35.
+
+Correction: According to section §2 of the portal, the applicant must be under 30 and in an apprenticeship or vocational training. They must also rent accommodation near their training centre or host company.
+
+How I found the mistake: I compared the AI's answer with the eligibility conditions in section §2 of the official portal.
+
+MISTAKE 2: The AI incorrectly states that the Large Family Bonus is available to families with two dependent children.
+
+Correction: According to section §3, the family must have at least three dependent children, and the youngest child must be under two years old or expected. The move must take place between the fourth month of pregnancy and the youngest child's second birthday. The application must be submitted within six months, and income conditions apply.
+
+How I found the mistake: I checked the number of children, the moving period, the application deadline and the income conditions in section §3.
+
+MISTAKE 3: The AI invents a Family Mobility tax credit of 25%, up to €2,000, using box 7MF.
+
+Correction: The portal does not list this tax credit. The portal's closing statement confirms that no other moving benefit is available beyond the benefits described.
+
+How I found the mistake: I searched the official portal for the claimed tax credit and checked the closing statement. I also noticed that the AI had omitted the real Towel Grant listed in section §4.
